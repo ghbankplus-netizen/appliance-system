@@ -1,0 +1,48 @@
+frontend/
+│
+├── src/
+│   ├── app/                    # Next.js App Router
+│   │   ├── login/
+│   │   │   └── page.tsx
+│   │   │
+│   │   ├── dashboard/
+│   │   │   └── page.tsx
+│   │   │
+│   │   ├── partners/
+│   │   │   ├── page.tsx
+│   │   │   ├── new/
+│   │   │   │   └── page.tsx
+│   │   │   └── [id]/
+│   │   │       └── page.tsx
+│   │   │
+│   │   ├── admin/
+│   │   │   └── approval/
+│   │   │       └── page.tsx
+│   │   │
+│   │   └── reports/
+│   │       └── page.tsx
+│
+│   ├── components/            # UI reusable
+│   │   ├── PartnerForm.tsx
+│   │   ├── PartnerTable.tsx
+│   │   └── Navbar.tsx
+│
+│   ├── services/              # API call
+│   │   ├── api.ts
+│   │   ├── authService.ts
+│   │   └── partnerService.ts
+│
+│   ├── hooks/                 # custom hooks
+│   │   └── useAuth.ts
+│
+│   ├── lib/
+│   │   └── axios.ts
+│
+│   ├── types/
+│   │   └── index.ts
+│
+│   └── styles/
+│       └── globals.css
+│
+├── package.json
+└── tailwind.config.js
