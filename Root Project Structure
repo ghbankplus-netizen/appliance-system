@@ -1,0 +1,6 @@
+appliance-system/
+│
+├── backend/
+├── frontend/
+├── docker-compose.yml
+└── README.md
