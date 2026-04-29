@@ -1,0 +1,46 @@
+backend/
+│
+├── src/
+│   ├── config/              # config ต่าง ๆ (db, env)
+│   │   └── db.js
+│
+│   ├── modules/             # แยกตาม feature (สำคัญมาก)
+│   │   ├── auth/
+│   │   │   ├── auth.controller.js
+│   │   │   ├── auth.service.js
+│   │   │   ├── auth.routes.js
+│   │   │   └── auth.validation.js
+│   │   │
+│   │   ├── user/
+│   │   │   ├── user.controller.js
+│   │   │   └── user.service.js
+│   │   │
+│   │   ├── partner/
+│   │   │   ├── partner.controller.js
+│   │   │   ├── partner.service.js
+│   │   │   ├── partner.routes.js
+│   │   │   └── partner.validation.js
+│   │   │
+│   │   └── report/
+│   │       ├── report.controller.js
+│   │       ├── report.service.js
+│   │       └── report.routes.js
+│
+│   ├── middleware/
+│   │   ├── auth.middleware.js      # JWT verify
+│   │   ├── role.middleware.js      # RBAC
+│   │   └── error.middleware.js
+│
+│   ├── utils/
+│   │   ├── jwt.js
+│   │   └── hash.js
+│
+│   ├── app.js              # express app config
+│   └── server.js           # entry point
+│
+├── prisma/
+│   ├── schema.prisma
+│   └── seed.js
+│
+├── package.json
+└── .env
